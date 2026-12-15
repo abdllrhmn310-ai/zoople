@@ -4,7 +4,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Anas | Developer</title>
+<title>Abdul Rahman | DevOps Journey</title>
 
 <style>
 * {
@@ -14,174 +14,117 @@
 }
 
 body {
-    font-family: Arial, sans-serif;
-    background: #080c18;
+    background: #08111f;
     color: white;
+    font-family: Arial, sans-serif;
 }
 
 header {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 25px 8%;
-    background: #111827;
+    padding: 25px;
+    text-align: center;
+    background: #111e30;
+    border-bottom: 2px solid #00d4ff;
 }
 
-.logo {
-    color: #00d4ff;
-    font-size: 25px;
-    font-weight: bold;
-}
-
-nav a {
-    color: white;
-    text-decoration: none;
-    margin-left: 25px;
-}
-
-nav a:hover {
+header h1 {
     color: #00d4ff;
 }
 
 .hero {
-    min-height: 85vh;
-    display: flex;
-    align-items: center;
-    justify-content: space-around;
-    padding: 50px 8%;
-    flex-wrap: wrap;
+    text-align: center;
+    padding: 60px 20px;
 }
 
-.hero-content {
-    max-width: 550px;
-}
-
-.hero h1 {
-    font-size: 55px;
+.hero h2 {
+    font-size: 35px;
     margin-bottom: 15px;
 }
 
-.hero h1 span {
+.hero span {
     color: #00d4ff;
 }
 
 .hero p {
-    color: #aaa;
+    color: #bdc9d8;
     line-height: 1.8;
 }
 
-.profile {
-    width: 260px;
-    height: 260px;
-    border-radius: 50%;
-    border: 5px solid #00d4ff;
-    background: linear-gradient(135deg, #123456, #00d4ff);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-size: 70px;
-    box-shadow: 0 0 40px #00d4ff66;
-}
-
-.btn {
-    display: inline-block;
-    margin-top: 25px;
-    padding: 13px 25px;
-    background: #00d4ff;
-    color: #080c18;
-    text-decoration: none;
-    border-radius: 30px;
-    font-weight: bold;
-}
-
-section {
-    padding: 70px 8%;
-    text-align: center;
-}
-
-h2 {
-    font-size: 35px;
-    margin-bottom: 35px;
-    color: #00d4ff;
-}
-
 .container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 20px;
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-    gap: 25px;
+    gap: 20px;
 }
 
 .card {
-    padding: 30px;
-    background: #151e30;
-    border: 1px solid #26364d;
-    border-radius: 15px;
-    transition: .4s;
+    background: #14243a;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #263c57;
+    transition: .3s;
 }
 
 .card:hover {
-    transform: translateY(-12px);
+    transform: translateY(-8px);
     border-color: #00d4ff;
-    box-shadow: 0 10px 30px #00d4ff22;
 }
 
 .card h3 {
     color: #00d4ff;
-    margin-bottom: 15px;
+    margin: 15px 0;
 }
 
 .card p {
-    color: #aaa;
+    color: #bdc9d8;
     line-height: 1.6;
 }
 
-.contact input,
-.contact textarea {
-    display: block;
-    width: 100%;
-    max-width: 550px;
-    margin: 15px auto;
-    padding: 15px;
-    border-radius: 8px;
-    border: 1px solid #26364d;
-    background: #151e30;
-    color: white;
+.icon {
+    font-size: 35px;
 }
 
-.contact button {
-    padding: 13px 30px;
+.flow {
+    text-align: center;
+    padding: 50px 15px;
+}
+
+.flow h2 {
+    color: #00d4ff;
+    margin-bottom: 25px;
+}
+
+.flow span {
+    display: inline-block;
+    background: #14243a;
+    padding: 15px;
+    margin: 7px;
+    border-radius: 8px;
+    border: 1px solid #00d4ff;
+}
+
+button {
     background: #00d4ff;
     border: none;
-    border-radius: 25px;
+    padding: 14px 25px;
+    border-radius: 8px;
     cursor: pointer;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+#result {
+    margin-top: 20px;
+    color: #00ff99;
+    font-size: 18px;
 }
 
 footer {
-    background: #111827;
     text-align: center;
+    background: #111e30;
     padding: 25px;
-    color: #aaa;
-}
-
-@media(max-width: 700px) {
-    header {
-        flex-direction: column;
-        gap: 20px;
-    }
-
-    nav a {
-        margin: 7px;
-        display: inline-block;
-    }
-
-    .hero h1 {
-        font-size: 38px;
-    }
-
-    .hero {
-        text-align: center;
-        gap: 40px;
-    }
+    color: #bdc9d8;
 }
 </style>
 </head>
@@ -189,117 +132,121 @@ footer {
 <body>
 
 <header>
-    <div class="logo">ANAS.DEV</div>
-
-    <nav>
-        <a href="#home">Home</a>
-        <a href="#about">About</a>
-        <a href="#skills">Skills</a>
-        <a href="#projects">Projects</a>
-        <a href="#contact">Contact</a>
-    </nav>
+    <h1>ABDUL RAHMAN | DEVOPS ENGINEER</h1>
+    <p>Understanding DevOps Through a Real Example</p>
 </header>
 
-<div class="hero" id="home">
+<div class="hero">
+    <h2>What is <span>DevOps?</span></h2>
 
-    <div class="hero-content">
-        <h1>Hi, I'm <span>Anas</span></h1>
-        <h2>Future Full Stack Developer</h2>
-
-        <p>
-            I build modern websites and explore cloud technologies.
-            My interests include AWS, Linux, programming and web development.
-        </p>
-
-        <a href="#projects" class="btn">View My Projects</a>
-    </div>
-
-    <div class="profile">👨‍💻</div>
-
+    <p>
+        Imagine Abdul Rahman is building a website.
+        He needs to develop, test, deploy and monitor it.
+        DevOps helps him automate and connect all these activities.
+    </p>
 </div>
 
-<section id="about">
-    <h2>About Me</h2>
-    <p>
-        Passionate about technology, cloud computing,
-        software development and solving real-world problems.
-    </p>
-</section>
+<section class="container">
 
-<section id="skills">
-    <h2>Technical Skills</h2>
-
-    <div class="container">
-        <div class="card">
-            <h3>HTML & CSS</h3>
-            <p>Building beautiful and responsive websites.</p>
-        </div>
-
-        <div class="card">
-            <h3>JavaScript</h3>
-            <p>Creating dynamic and interactive applications.</p>
-        </div>
-
-        <div class="card">
-            <h3>AWS Cloud</h3>
-            <p>Learning EC2, S3 and cloud infrastructure.</p>
-        </div>
-
-        <div class="card">
-            <h3>Linux</h3>
-            <p>Working with Ubuntu, shell commands and servers.</p>
-        </div>
+    <div class="card">
+        <div class="icon">💻</div>
+        <h3>1. Development</h3>
+        <p>
+            Abdul Rahman writes website code using HTML,
+            CSS and JavaScript.
+            <br><br>
+            Tool: Git, GitHub
+        </p>
     </div>
-</section>
 
-<section id="projects">
-    <h2>Featured Projects</h2>
-
-    <div class="container">
-        <div class="card">
-            <h3>Portfolio Website</h3>
-            <p>Personal developer portfolio.</p>
-        </div>
-
-        <div class="card">
-            <h3>E-Commerce Website</h3>
-            <p>Modern online shopping platform.</p>
-        </div>
-
-        <div class="card">
-            <h3>AWS Deployment</h3>
-            <p>Hosting websites using EC2 and Nginx.</p>
-        </div>
+    <div class="card">
+        <div class="icon">🧪</div>
+        <h3>2. Testing</h3>
+        <p>
+            Abdul Rahman checks whether his website
+            works correctly and fixes bugs.
+            <br><br>
+            Tool: Jenkins, Testing tools
+        </p>
     </div>
+
+    <div class="card">
+        <div class="icon">🚀</div>
+        <h3>3. Deployment</h3>
+        <p>
+            Abdul Rahman uploads his website
+            to an AWS EC2 server using Nginx.
+            <br><br>
+            Tool: AWS, Docker
+        </p>
+    </div>
+
+    <div class="card">
+        <div class="icon">📊</div>
+        <h3>4. Monitoring</h3>
+        <p>
+            Abdul Rahman monitors server health,
+            website performance and errors.
+            <br><br>
+            Tool: Prometheus, Grafana
+        </p>
+    </div>
+
 </section>
 
-<section id="contact">
-    <h2>Contact Me</h2>
+<div class="flow">
+    <h2>DevOps Lifecycle</h2>
 
-    <form class="contact" onsubmit="submitForm(event)">
-        <input type="text" placeholder="Your Name" required>
-        <input type="email" placeholder="Email Address" required>
-        <textarea rows="5" placeholder="Your Message" required></textarea>
-        <button type="submit">Submit Message</button>
-    </form>
-</section>
+    <span>Code</span> →
+    <span>Build</span> →
+    <span>Test</span> →
+    <span>Deploy</span> →
+    <span>Monitor</span>
+
+    <br>
+
+    <button onclick="startDevOps()">
+        Start Abdul's DevOps Journey
+    </button>
+
+    <div id="result"></div>
+</div>
 
 <footer>
-    <p>© 2026 Anas.dev | Built with HTML, CSS & JavaScript</p>
+    <h3>Abdul Rahman | Future DevOps Engineer</h3>
+    <p>Learn • Automate • Deploy • Monitor</p>
+    <p>© 2026 All Rights Reserved</p>
 </footer>
 
 <script>
-function submitForm(event) {
-    event.preventDefault();
+const stages = [
+    "💻 Abdul Rahman is writing code...",
+    "⚙️ Building the application...",
+    "🧪 Testing the application...",
+    "🚀 Deploying to AWS EC2...",
+    "📊 Monitoring the server...",
+    "✅ Website successfully deployed!"
+];
 
-    alert("Thank you for contacting me!");
+let current = 0;
 
-    event.target.reset();
+function startDevOps() {
+    current = 0;
+
+    const result = document.getElementById("result");
+
+    function nextStage() {
+        result.textContent = stages[current];
+        current++;
+
+        if (current < stages.length) {
+            setTimeout(nextStage, 1500);
+        }
+    }
+
+    nextStage();
 }
 </script>
 
 </body>
 </html>
-
-
-
