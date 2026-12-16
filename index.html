@@ -1,482 +1,110 @@
-
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Abdul Rahman | DevOps Engineer</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>What is DevOps?</title>
 
-<style>
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    scroll-behavior: smooth;
-}
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #101827;
+            color: white;
+            text-align: center;
+        }
 
-body {
-    background: #050b1c;
-    color: white;
-    font-family: Arial, sans-serif;
-    overflow-x: hidden;
-}
+        header {
+            background: #172554;
+            padding: 25px;
+        }
 
-header {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 22px 7%;
-    background: #101a31;
-    border-bottom: 1px solid #00d4ff;
-    position: sticky;
-    top: 0;
-    z-index: 10;
-}
+        h1 {
+            color: #38bdf8;
+            font-size: 38px;
+        }
 
-.logo {
-    color: #00d4ff;
-    font-size: 23px;
-    font-weight: bold;
-}
+        .container {
+            max-width: 700px;
+            margin: 40px auto;
+            padding: 25px;
+        }
 
-nav a {
-    color: white;
-    text-decoration: none;
-    margin-left: 20px;
-    transition: .3s;
-}
+        .card {
+            background: #1e293b;
+            padding: 25px;
+            margin: 20px 0;
+            border-radius: 15px;
+            transition: 0.3s;
+        }
 
-nav a:hover {
-    color: #00d4ff;
-}
+        .card:hover {
+            transform: scale(1.04);
+            background: #334155;
+        }
 
-.hero {
-    min-height: 480px;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    text-align: center;
-    padding: 50px 20px;
-    background: radial-gradient(circle, #142b60, #050b1c 70%);
-}
+        h2 {
+            color: #38bdf8;
+        }
 
-.hero h1 {
-    font-size: clamp(35px, 6vw, 60px);
-    animation: appear 1s ease;
-}
-
-.hero h1 span {
-    color: #00d4ff;
-}
-
-.hero p {
-    margin-top: 20px;
-    color: #c3d5ef;
-    line-height: 1.8;
-    max-width: 650px;
-}
-
-.infinity {
-    font-size: 110px;
-    color: #00d4ff;
-    text-shadow: 0 0 30px #00d4ff;
-    animation: rotate 5s linear infinite;
-    margin-top: 20px;
-}
-
-@keyframes rotate {
-    0% { transform: rotateY(0deg); }
-    100% { transform: rotateY(360deg); }
-}
-
-@keyframes appear {
-    from { opacity: 0; transform: translateY(40px); }
-    to { opacity: 1; transform: translateY(0); }
-}
-
-section {
-    padding: 65px 7%;
-    text-align: center;
-}
-
-h2 {
-    color: #00d4ff;
-    margin-bottom: 35px;
-    font-size: 32px;
-}
-
-.cards {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-    gap: 22px;
-}
-
-.card {
-    background: linear-gradient(145deg, #142846, #10172b);
-    border: 1px solid #164e80;
-    padding: 28px 20px;
-    border-radius: 15px;
-    transition: .4s;
-}
-
-.card:hover {
-    transform: translateY(-12px) scale(1.03);
-    box-shadow: 0 0 25px #00d4ff55;
-    border-color: #00d4ff;
-}
-
-.card .icon {
-    font-size: 45px;
-}
-
-.card h3 {
-    color: #00d4ff;
-    margin: 15px 0;
-}
-
-.card p {
-    color: #b6c6dd;
-    line-height: 1.6;
-}
-
-.flow {
-    background: #0b1428;
-}
-
-.steps {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 15px;
-}
-
-.step {
-    background: #172c4b;
-    border: 2px solid #00d4ff;
-    border-radius: 12px;
-    padding: 20px;
-    width: 145px;
-    transition: .4s;
-}
-
-.step.active {
-    background: #00577b;
-    box-shadow: 0 0 30px #00d4ff;
-    transform: scale(1.1);
-}
-
-.arrow {
-    font-size: 28px;
-    color: #00d4ff;
-    animation: pulse 1s infinite alternate;
-}
-
-@keyframes pulse {
-    to { opacity: .3; transform: translateX(7px); }
-}
-
-.action {
-    margin-top: 35px;
-    padding: 15px 30px;
-    border: none;
-    border-radius: 30px;
-    background: #00d4ff;
-    color: #061225;
-    font-size: 16px;
-    font-weight: bold;
-    cursor: pointer;
-    box-shadow: 0 0 20px #00d4ff66;
-    transition: .3s;
-}
-
-.action:hover {
-    transform: scale(1.08);
-    box-shadow: 0 0 35px #00d4ff;
-}
-
-#explanation {
-    color: #00eaff;
-    margin-top: 25px;
-    min-height: 50px;
-    line-height: 1.6;
-}
-
-.tools {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
-    gap: 20px;
-}
-
-.tool {
-    background: #17243d;
-    padding: 20px;
-    border-radius: 12px;
-    font-size: 19px;
-    transition: .3s;
-}
-
-.tool:hover {
-    transform: rotate(-3deg) scale(1.1);
-    color: #00d4ff;
-}
-
-.rocket {
-    font-size: 65px;
-    display: inline-block;
-    animation: launch 3s ease-in-out infinite;
-}
-
-@keyframes launch {
-    0%, 100% { transform: translateY(0); }
-    50% { transform: translateY(-25px) rotate(-10deg); }
-}
-
-.cloud {
-    font-size: 60px;
-    animation: float 3s ease-in-out infinite;
-}
-
-@keyframes float {
-    0%, 100% { transform: translateY(0); }
-    50% { transform: translateY(-15px); }
-}
-
-footer {
-    padding: 30px;
-    text-align: center;
-    background: #101a31;
-    color: #9db3ce;
-    border-top: 1px solid #00d4ff;
-}
-
-@media(max-width: 650px) {
-    header {
-        flex-direction: column;
-        gap: 18px;
-    }
-
-    nav {
-        text-align: center;
-    }
-
-    nav a {
-        display: inline-block;
-        margin: 7px;
-    }
-
-    .arrow {
-        display: none;
-    }
-}
-</style>
+        footer {
+            background: #172554;
+            padding: 20px;
+            margin-top: 40px;
+        }
+    </style>
 </head>
 
 <body>
 
-<header>
-    <div class="logo">☁ ABDUL RAHMAN | DevOps</div>
-    <nav>
-        <a href="#home">Home</a>
-        <a href="#journey">Journey</a>
-        <a href="#tools">Tools</a>
-        <a href="#about">About</a>
-    </nav>
-</header>
+    <header>
+        <h1>🚀 What is DevOps?</h1>
+        <p>Learn DevOps in Simple Words</p>
+    </header>
 
-<!-- HERO SECTION -->
+    <div class="container">
 
-<div class="hero" id="home">
-    <h1>What is <span>DevOps?</span></h1>
-
-    <p>
-        Welcome! I'm Abdul Rahman.
-        Let's understand how developers build applications
-        and DevOps engineers deploy them using automation,
-        cloud computing and monitoring.
-    </p>
-
-    <div class="infinity">∞</div>
-
-    <h3>Development + Operations = DevOps</h3>
-    <div class="cloud">☁️</div>
-</div>
-
-<!-- DEVOPS JOURNEY -->
-
-<section class="flow" id="journey">
-
-    <h2>🚀 Abdul Rahman's DevOps Journey</h2>
-
-    <div class="steps">
-
-        <div class="step" id="s0">
-            <div class="icon">💻</div>
-            <h3>Code</h3>
+        <div class="card">
+            <h2>💡 Definition</h2>
+            <p>
+                DevOps is a combination of Development and Operations.
+                It helps developers and IT teams work together to build,
+                test and deliver software faster.
+            </p>
         </div>
 
-        <div class="arrow">➜</div>
-
-        <div class="step" id="s1">
-            <div class="icon">⚙️</div>
-            <h3>Build</h3>
+        <div class="card">
+            <h2>⚙️ How DevOps Works</h2>
+            <p>
+                Developers write code, GitHub stores the code,
+                Jenkins automates the process, and servers deploy
+                the application using tools like Nginx.
+            </p>
         </div>
 
-        <div class="arrow">➜</div>
-
-        <div class="step" id="s2">
-            <div class="icon">🧪</div>
-            <h3>Test</h3>
+        <div class="card">
+            <h2>🛠️ Popular DevOps Tools</h2>
+            <p>
+                Git | GitHub | Linux | Docker | Jenkins |
+                Kubernetes | AWS | Ansible
+            </p>
         </div>
 
-        <div class="arrow">➜</div>
-
-        <div class="step" id="s3">
-            <div class="icon">🐳</div>
-            <h3>Package</h3>
-        </div>
-
-        <div class="arrow">➜</div>
-
-        <div class="step" id="s4">
-            <div class="icon">☁️</div>
-            <h3>Deploy</h3>
-        </div>
-
-        <div class="arrow">➜</div>
-
-        <div class="step" id="s5">
-            <div class="icon">📊</div>
-            <h3>Monitor</h3>
+        <div class="card">
+            <h2>🎯 Benefits of DevOps</h2>
+            <p>
+                Faster software delivery, automation,
+                better teamwork, fewer errors and reliable applications.
+            </p>
         </div>
 
     </div>
 
-    <button class="action" onclick="startJourney()">
-        ▶ Start DevOps Journey
-    </button>
-
-    <div id="explanation">
-        Click the button to watch Abdul's DevOps process!
-    </div>
-
-</section>
-
-<!-- TOOLS -->
-
-<section id="tools">
-
-    <h2>🛠 DevOps Tools</h2>
-
-    <div class="tools">
-        <div class="tool">🐙<br>GitHub</div>
-        <div class="tool">🔧<br>Jenkins</div>
-        <div class="tool">🐳<br>Docker</div>
-        <div class="tool">☁️<br>AWS</div>
-        <div class="tool">🔥<br>Prometheus</div>
-        <div class="tool">📊<br>Grafana</div>
-    </div>
-
-</section>
-
-<!-- DEPLOYMENT -->
-
-<section id="about">
-
-    <h2>🚀 Successful Deployment</h2>
-
-    <div class="rocket">🚀</div>
-
-    <h3 style="color:#00d4ff; margin:20px;">
-        Abdul Rahman's Website is Live!
-    </h3>
-
-    <p style="color:#bdc9d8; line-height:1.8;">
-        Abdul writes code, tests it, packages the application,
-        deploys it on AWS EC2 and monitors the server.
-        That's a simplified example of DevOps in action.
-    </p>
-
-</section>
-
-<footer>
-    <h3>Abdul Rahman | Future DevOps Engineer</h3>
-    <p style="margin-top:12px;">
-        Learn • Automate • Deploy • Monitor
-    </p>
-    <p style="margin-top:12px;">© 2026 Abdul Rahman</p>
-</footer>
-
-<script>
-
-const stages = [
-    {
-        title: "💻 CODE",
-        text: "Abdul Rahman writes application code and saves it in GitHub."
-    },
-    {
-        title: "⚙️ BUILD",
-        text: "A CI tool like Jenkins builds the application automatically."
-    },
-    {
-        title: "🧪 TEST",
-        text: "Automated tests check the application for errors."
-    },
-    {
-        title: "🐳 PACKAGE",
-        text: "Docker packages the application with its dependencies."
-    },
-    {
-        title: "☁️ DEPLOY",
-        text: "The application is deployed to an AWS EC2 server."
-    },
-    {
-        title: "📊 MONITOR",
-        text: "Prometheus and Grafana help monitor performance and health."
-    }
-];
-
-let current = 0;
-let timer;
-
-function startJourney() {
-
-    clearInterval(timer);
-    current = 0;
-
-    document.querySelectorAll(".step").forEach(step => {
-        step.classList.remove("active");
-    });
-
-    function showStage() {
-
-        document.querySelectorAll(".step").forEach(step => {
-            step.classList.remove("active");
-        });
-
-        if (current >= stages.length) {
-            document.getElementById("explanation").innerHTML =
-                "✅ Congratulations! Abdul completed the DevOps lifecycle!";
-            clearInterval(timer);
-            return;
-        }
-
-        document.getElementById("s" + current)
-            .classList.add("active");
-
-        document.getElementById("explanation").innerHTML =
-            "<strong>" + stages[current].title + "</strong><br>" +
-            stages[current].text;
-
-        current++;
-    }
-
-    showStage();
-    timer = setInterval(showStage, 2500);
-}
-
-</script>
+    <footer>
+        <p>Created by Abdul Rahman | Learning DevOps 🚀</p>
+    </footer>
 
 </body>
 </html>
+```
