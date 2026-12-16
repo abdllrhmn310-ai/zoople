@@ -2,108 +2,215 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>What is DevOps?</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My World | Abdul Rahman</title>
 
-    <style>
-        body {
-            margin: 0;
-            font-family: Arial, sans-serif;
-            background: #101827;
-            color: white;
-            text-align: center;
-        }
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
 
-        header {
-            background: #172554;
-            padding: 25px;
-        }
+body {
+    background: #050816;
+    color: white;
+    overflow-x: hidden;
+}
 
-        h1 {
-            color: #38bdf8;
-            font-size: 38px;
-        }
+header {
+    padding: 25px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
 
-        .container {
-            max-width: 700px;
-            margin: 40px auto;
-            padding: 25px;
-        }
+.logo {
+    color: #00e5ff;
+    font-size: 24px;
+    font-weight: bold;
+}
 
-        .card {
-            background: #1e293b;
-            padding: 25px;
-            margin: 20px 0;
-            border-radius: 15px;
-            transition: 0.3s;
-        }
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
 
-        .card:hover {
-            transform: scale(1.04);
-            background: #334155;
-        }
+nav a:hover {
+    color: #00e5ff;
+}
 
-        h2 {
-            color: #38bdf8;
-        }
+.hero {
+    min-height: 85vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px;
+    background: radial-gradient(circle, #172554, #050816 65%);
+}
 
-        footer {
-            background: #172554;
-            padding: 20px;
-            margin-top: 40px;
-        }
-    </style>
+.hero h1 {
+    font-size: clamp(42px, 8vw, 75px);
+    animation: glow 2s infinite alternate;
+}
+
+.hero h1 span {
+    color: #00e5ff;
+}
+
+.hero p {
+    margin: 20px;
+    color: #cbd5e1;
+    font-size: 18px;
+}
+
+button {
+    padding: 14px 28px;
+    border: none;
+    border-radius: 30px;
+    background: #00e5ff;
+    color: #050816;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 25px #00e5ff;
+}
+
+section {
+    padding: 65px 8%;
+    text-align: center;
+}
+
+h2 {
+    color: #00e5ff;
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 22px;
+}
+
+.card {
+    background: #111c35;
+    padding: 30px;
+    border: 1px solid #243b60;
+    border-radius: 18px;
+    transition: 0.4s;
+}
+
+.card:hover {
+    transform: translateY(-12px);
+    border-color: #00e5ff;
+    box-shadow: 0 0 20px #00e5ff44;
+}
+
+.card h3 {
+    margin-bottom: 15px;
+    color: #38bdf8;
+}
+
+.card p {
+    color: #cbd5e1;
+    line-height: 1.6;
+}
+
+footer {
+    background: #111c35;
+    padding: 25px;
+    text-align: center;
+    color: #94a3b8;
+}
+
+@keyframes glow {
+    from { text-shadow: 0 0 10px #00e5ff; }
+    to { text-shadow: 0 0 35px #00e5ff, 0 0 60px #2563eb; }
+}
+
+html {
+    scroll-behavior: smooth;
+}
+</style>
 </head>
 
 <body>
 
-    <header>
-        <h1>🚀 What is DevOps?</h1>
-        <p>Learn DevOps in Simple Words</p>
-    </header>
+<header>
+    <div class="logo">🌌 MY WORLD</div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#dreams">Dreams</a>
+        <a href="#skills">Skills</a>
+        <a href="#about">About</a>
+    </nav>
+</header>
 
-    <div class="container">
+<div class="hero" id="home">
+    <h1>Welcome to <span>My World</span></h1>
+    <p>I'm Abdul Rahman — Dream Big. Learn More. Build the Future.</p>
+    <button onclick="document.getElementById('dreams').scrollIntoView()">
+        Explore My Universe 🚀
+    </button>
+</div>
 
+<section id="dreams">
+    <h2>✨ My Dreams</h2>
+    <div class="cards">
         <div class="card">
-            <h2>💡 Definition</h2>
-            <p>
-                DevOps is a combination of Development and Operations.
-                It helps developers and IT teams work together to build,
-                test and deliver software faster.
-            </p>
+            <h3>🚀 My Future</h3>
+            <p>Become a successful DevOps Engineer and build amazing technology.</p>
         </div>
-
         <div class="card">
-            <h2>⚙️ How DevOps Works</h2>
-            <p>
-                Developers write code, GitHub stores the code,
-                Jenkins automates the process, and servers deploy
-                the application using tools like Nginx.
-            </p>
+            <h3>🌍 My Vision</h3>
+            <p>Explore the world, gain knowledge and create something meaningful.</p>
         </div>
-
         <div class="card">
-            <h2>🛠️ Popular DevOps Tools</h2>
-            <p>
-                Git | GitHub | Linux | Docker | Jenkins |
-                Kubernetes | AWS | Ansible
-            </p>
+            <h3>🔥 My Motivation</h3>
+            <p>Never stop learning. Every small step creates a bigger future.</p>
         </div>
-
-        <div class="card">
-            <h2>🎯 Benefits of DevOps</h2>
-            <p>
-                Faster software delivery, automation,
-                better teamwork, fewer errors and reliable applications.
-            </p>
-        </div>
-
     </div>
+</section>
 
-    <footer>
-        <p>Created by Abdul Rahman | Learning DevOps 🚀</p>
-    </footer>
+<section id="skills">
+    <h2>💻 My Tech Universe</h2>
+    <div class="cards">
+        <div class="card"><h3>🐧 Linux</h3><p>Managing servers and systems.</p></div>
+        <div class="card"><h3>🐙 Git & GitHub</h3><p>Managing and sharing code.</p></div>
+        <div class="card"><h3>🔧 Jenkins</h3><p>Automating software deployment.</p></div>
+        <div class="card"><h3>☁️ AWS</h3><p>Building in the cloud.</p></div>
+        <div class="card"><h3>🐳 Docker</h3><p>Running applications in containers.</p></div>
+        <div class="card"><h3>🌐 Nginx</h3><p>Serving websites to the world.</p></div>
+    </div>
+</section>
+
+<section id="about">
+    <h2>🌟 About My World</h2>
+    <div class="card">
+        <p>
+            I am Abdul Rahman. This is my digital universe.
+            I believe every great achievement starts with a dream.
+            My journey is about learning technology, solving problems
+            and turning ideas into reality.
+        </p>
+        <br>
+        <h3 style="color:#00e5ff">My Motto: Think Big. Start Small. Never Give Up.</h3>
+    </div>
+</section>
+
+<footer>
+    <p>Made with ❤️ by Abdul Rahman | My World © 2026</p>
+</footer>
 
 </body>
 </html>
