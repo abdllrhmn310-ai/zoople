@@ -4,18 +4,18 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>My World | Abdul Rahman</title>
+<title>AI Revolution</title>
 
 <style>
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    font-family: 'Segoe UI', sans-serif;
+    font-family: Arial, sans-serif;
 }
 
 body {
-    background: #050816;
+    background: #030712;
     color: white;
     overflow-x: hidden;
 }
@@ -25,11 +25,12 @@ header {
     display: flex;
     justify-content: space-between;
     align-items: center;
+    background: #080f20;
 }
 
 .logo {
-    color: #00e5ff;
-    font-size: 24px;
+    color: #00f5ff;
+    font-size: 25px;
     font-weight: bold;
 }
 
@@ -40,7 +41,7 @@ nav a {
 }
 
 nav a:hover {
-    color: #00e5ff;
+    color: #00f5ff;
 }
 
 .hero {
@@ -51,74 +52,74 @@ nav a:hover {
     align-items: center;
     text-align: center;
     padding: 30px;
-    background: radial-gradient(circle, #172554, #050816 65%);
+    background: radial-gradient(circle, #12305a, #030712 65%);
 }
 
 .hero h1 {
     font-size: clamp(42px, 8vw, 75px);
-    animation: glow 2s infinite alternate;
+    animation: neon 2s infinite alternate;
 }
 
-.hero h1 span {
-    color: #00e5ff;
+.hero span {
+    color: #00f5ff;
 }
 
 .hero p {
-    margin: 20px;
+    margin: 25px 0;
+    font-size: 19px;
     color: #cbd5e1;
-    font-size: 18px;
 }
 
 button {
-    padding: 14px 28px;
-    border: none;
+    padding: 15px 30px;
+    border: 1px solid #00f5ff;
+    background: transparent;
+    color: #00f5ff;
     border-radius: 30px;
-    background: #00e5ff;
-    color: #050816;
-    font-weight: bold;
     cursor: pointer;
     transition: 0.3s;
 }
 
 button:hover {
-    transform: scale(1.1);
-    box-shadow: 0 0 25px #00e5ff;
+    background: #00f5ff;
+    color: #030712;
+    box-shadow: 0 0 30px #00f5ff;
 }
 
 section {
-    padding: 65px 8%;
+    padding: 70px 8%;
     text-align: center;
 }
 
 h2 {
-    color: #00e5ff;
-    font-size: 32px;
-    margin-bottom: 30px;
+    color: #00f5ff;
+    font-size: 34px;
+    margin-bottom: 35px;
 }
 
 .cards {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-    gap: 22px;
+    gap: 25px;
 }
 
 .card {
-    background: #111c35;
+    background: #101c32;
+    border: 1px solid #1e4564;
     padding: 30px;
-    border: 1px solid #243b60;
-    border-radius: 18px;
+    border-radius: 20px;
     transition: 0.4s;
 }
 
 .card:hover {
     transform: translateY(-12px);
-    border-color: #00e5ff;
-    box-shadow: 0 0 20px #00e5ff44;
+    box-shadow: 0 0 25px #00f5ff55;
+    border-color: #00f5ff;
 }
 
 .card h3 {
+    color: #00f5ff;
     margin-bottom: 15px;
-    color: #38bdf8;
 }
 
 .card p {
@@ -126,16 +127,20 @@ h2 {
     line-height: 1.6;
 }
 
-footer {
-    background: #111c35;
-    padding: 25px;
-    text-align: center;
-    color: #94a3b8;
+.future {
+    background: linear-gradient(135deg, #102342, #080f20);
 }
 
-@keyframes glow {
-    from { text-shadow: 0 0 10px #00e5ff; }
-    to { text-shadow: 0 0 35px #00e5ff, 0 0 60px #2563eb; }
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #94a3b8;
+    background: #080f20;
+}
+
+@keyframes neon {
+    from { text-shadow: 0 0 10px #00f5ff; }
+    to { text-shadow: 0 0 35px #00f5ff, 0 0 60px #2563eb; }
 }
 
 html {
@@ -147,69 +152,79 @@ html {
 <body>
 
 <header>
-    <div class="logo">🌌 MY WORLD</div>
+    <div class="logo">🤖 AI REVOLUTION</div>
     <nav>
         <a href="#home">Home</a>
-        <a href="#dreams">Dreams</a>
-        <a href="#skills">Skills</a>
-        <a href="#about">About</a>
+        <a href="#technology">Technology</a>
+        <a href="#future">Future</a>
     </nav>
 </header>
 
 <div class="hero" id="home">
-    <h1>Welcome to <span>My World</span></h1>
-    <p>I'm Abdul Rahman — Dream Big. Learn More. Build the Future.</p>
-    <button onclick="document.getElementById('dreams').scrollIntoView()">
-        Explore My Universe 🚀
+    <h1>WELCOME TO THE <span>AI ERA</span></h1>
+    <p>Artificial Intelligence is transforming the future of humanity.</p>
+    <button onclick="document.getElementById('technology').scrollIntoView()">
+        Explore AI 🚀
     </button>
 </div>
 
-<section id="dreams">
-    <h2>✨ My Dreams</h2>
+<section id="technology">
+    <h2>⚡ AI Technologies</h2>
+
     <div class="cards">
         <div class="card">
-            <h3>🚀 My Future</h3>
-            <p>Become a successful DevOps Engineer and build amazing technology.</p>
+            <h3>🧠 Machine Learning</h3>
+            <p>Machines learn from data and improve their performance.</p>
         </div>
+
         <div class="card">
-            <h3>🌍 My Vision</h3>
-            <p>Explore the world, gain knowledge and create something meaningful.</p>
+            <h3>💬 Generative AI</h3>
+            <p>AI creates text, images, music and new ideas.</p>
         </div>
+
         <div class="card">
-            <h3>🔥 My Motivation</h3>
-            <p>Never stop learning. Every small step creates a bigger future.</p>
+            <h3>👁️ Computer Vision</h3>
+            <p>AI understands images, videos and the visual world.</p>
+        </div>
+
+        <div class="card">
+            <h3>🦾 Robotics</h3>
+            <p>Intelligent machines help humans perform tasks.</p>
         </div>
     </div>
 </section>
 
-<section id="skills">
-    <h2>💻 My Tech Universe</h2>
+<section class="future" id="future">
+    <h2>🌍 The Future of AI</h2>
+
     <div class="cards">
-        <div class="card"><h3>🐧 Linux</h3><p>Managing servers and systems.</p></div>
-        <div class="card"><h3>🐙 Git & GitHub</h3><p>Managing and sharing code.</p></div>
-        <div class="card"><h3>🔧 Jenkins</h3><p>Automating software deployment.</p></div>
-        <div class="card"><h3>☁️ AWS</h3><p>Building in the cloud.</p></div>
-        <div class="card"><h3>🐳 Docker</h3><p>Running applications in containers.</p></div>
-        <div class="card"><h3>🌐 Nginx</h3><p>Serving websites to the world.</p></div>
+        <div class="card">
+            <h3>🏥 Healthcare</h3>
+            <p>Helping doctors analyze information and support diagnosis.</p>
+        </div>
+
+        <div class="card">
+            <h3>🚗 Transportation</h3>
+            <p>Smarter navigation and autonomous driving systems.</p>
+        </div>
+
+        <div class="card">
+            <h3>☁️ Cloud & DevOps</h3>
+            <p>AI helps automate workflows and monitor applications.</p>
+        </div>
     </div>
 </section>
 
-<section id="about">
-    <h2>🌟 About My World</h2>
-    <div class="card">
-        <p>
-            I am Abdul Rahman. This is my digital universe.
-            I believe every great achievement starts with a dream.
-            My journey is about learning technology, solving problems
-            and turning ideas into reality.
-        </p>
-        <br>
-        <h3 style="color:#00e5ff">My Motto: Think Big. Start Small. Never Give Up.</h3>
-    </div>
+<section>
+    <h2>✨ The AI Revolution Has Begun</h2>
+    <p style="color:#cbd5e1; line-height:1.8;">
+        AI is not just technology. It is a new way to solve problems,
+        discover possibilities and build a smarter future.
+    </p>
 </section>
 
 <footer>
-    <p>Made with ❤️ by Abdul Rahman | My World © 2026</p>
+    <p>AI REVOLUTION © 2026 | Designed by Abdul Rahman 🤖</p>
 </footer>
 
 </body>
